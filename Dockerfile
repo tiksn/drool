@@ -1,4 +1,4 @@
-FROM hashicorp/terraform:1.17.2
+FROM hashicorp/terraform:1.17.3
 
 COPY ./terraform /terraform
 
